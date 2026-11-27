@@ -1,0 +1,17 @@
+slug,short_name,M_dup,ctrl_near_dup_05,exact_dup_near_dup_05,near1pct_near_dup_05,ctrl_tsci_d2,exact_dup_tsci_d2,near1pct_tsci_d2,ctrl_min_rel_d1,near1pct_min_rel_d1
+zen_pine_ftir,Pine FT-IR,100,0.0,1.0,1.0,0.043863,1.0,0.994249,0.372077,0.00286
+zen_raman_oils,Edible Oils Raman,56,0.0,1.0,0.625,0.027067,1.0,0.918521,0.310215,0.022738
+zen_bacteria_nir,Bacteria NIR,42,0.190476,1.0,1.0,0.276794,1.0,0.924325,0.015621,0.003762
+eco_cucurbita,Squash Stress,18,0.0,1.0,1.0,0.141001,1.0,0.932736,0.218305,0.019805
+eco_corn_varieties,Maize Varieties,144,0.0,1.0,0.923611,0.092851,1.0,0.970124,0.169597,0.023636
+eco_purdue_plsr,Hardwood Seedlings,234,0.08547,1.0,1.0,0.097779,1.0,0.981258,0.0,0.0
+eco_calcareous,UK Grassland,220,0.0,1.0,0.995455,0.126185,1.0,0.959141,0.101975,0.013884
+eco_knotweed,Knotweed Species,80,0.0,1.0,0.85,0.16435,1.0,0.932048,0.11377,0.012492
+zen_timber_nir,Timber MicroNIR,108,0.0,1.0,0.037037,0.128727,1.0,0.75175,0.083671,0.0419
+zen_pea_forage,Pea Forage,72,0.0,1.0,0.638889,0.111517,1.0,0.913868,0.187739,0.030304
+eco_paddy_rice,Paddy Rice N,96,0.166667,1.0,0.8125,0.063234,1.0,0.975388,0.0,0.0
+eco_angers,ANGERS Leaves,42,0.0,1.0,1.0,0.118193,1.0,0.947395,0.198405,0.007925
+eco_sierra_fresh,Sierra Leaves,34,0.0,1.0,0.470588,0.111649,1.0,0.870915,0.172728,0.012998
+eco_rosa_rugosa,Dune Grassland,50,0.0,1.0,1.0,0.207468,1.0,0.903162,0.090327,0.011413
+eco_talladega,Talladega Trees,58,0.0,1.0,1.0,0.174186,1.0,0.923896,0.125608,0.01327
+dryad_plant_div,Andean Flora,40,0.0,1.0,0.9,0.132541,1.0,0.91523,0.217341,0.016159

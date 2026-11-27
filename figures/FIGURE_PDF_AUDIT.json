@@ -1,0 +1,86 @@
+[
+  {
+    "stem": "Figure1_Prop1_Leakage_and_Ghost",
+    "width_in": 6.092,
+    "height_in": 7.577,
+    "panel_letters": {
+      "A": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "B": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "C": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      }
+    },
+    "min_general_font_pt": 6.05,
+    "min_subscript_font_pt": null,
+    "pdf_ok": true
+  },
+  {
+    "stem": "Figure2_Blind_Audit_Limits_and_Duplicates",
+    "width_in": 6.148,
+    "height_in": 5.405,
+    "panel_letters": {
+      "A": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "B": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "C": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      }
+    },
+    "min_general_font_pt": 6.05,
+    "min_subscript_font_pt": 4.76,
+    "pdf_ok": true
+  },
+  {
+    "stem": "Figure3_CostRegime_Budget_and_Preproc",
+    "width_in": 6.124,
+    "height_in": 7.316,
+    "panel_letters": {
+      "A": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "B": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "C": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      }
+    },
+    "min_general_font_pt": 6.1,
+    "min_subscript_font_pt": null,
+    "pdf_ok": true
+  },
+  {
+    "stem": "Figure4_Risk_Atlas_and_Grouping",
+    "width_in": 6.14,
+    "height_in": 3.034,
+    "panel_letters": {
+      "A": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "B": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      }
+    },
+    "min_general_font_pt": 6.1,
+    "min_subscript_font_pt": null,
+    "pdf_ok": true
+  }
+]

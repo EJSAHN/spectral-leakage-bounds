@@ -1,0 +1,13 @@
+# Exclude third-party raw spectral archives (re-fetched via scripts/fetch_sources.py)
+data/raw/*
+!data/raw/expected_sha256.json
+
+# Python and OS artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx

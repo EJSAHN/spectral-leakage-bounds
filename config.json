@@ -1,0 +1,444 @@
+{
+  "project_slug": "05_spectral_leakage_bounds",
+  "repo_slug": "spectral-leakage-bounds",
+  "repo_url": "https://github.com/EJSAHN/spectral-leakage-bounds",
+  "random_seed": 20261126,
+  "n_folds": 5,
+  "n_repeats_real": 5,
+  "n_null_perms": 20,
+  "n_tsci_null_draws": 50,
+  "n_budget_repeats": 25,
+  "max_rows_cap": 3000,
+  "pls_max_components": 15,
+  "ridge_alphas": [0.01, 0.1, 1.0, 10.0, 100.0, 1000.0],
+  "svm_cs": [0.1, 1.0, 10.0],
+  "sg_window": 11,
+  "sg_polyorder": 2,
+  "preproc_top_k_features": 25,
+  "pilot_datasets": [
+    "dryad_pollen_ftir",
+    "zen_pulp_nir",
+    "eco_pvy_greenhouse",
+    "eco_lopex93"
+  ],
+  "heldout_datasets": [
+    "zen_pine_ftir",
+    "zen_raman_oils",
+    "zen_bacteria_nir",
+    "eco_cucurbita",
+    "eco_corn_varieties",
+    "eco_purdue_plsr",
+    "eco_calcareous",
+    "eco_knotweed",
+    "zen_timber_nir",
+    "zen_pea_forage",
+    "eco_paddy_rice",
+    "eco_angers",
+    "eco_sierra_fresh",
+    "eco_rosa_rugosa",
+    "eco_talladega",
+    "dryad_plant_div"
+  ],
+  "datasets": {
+    "dryad_pollen_ftir": {
+      "display_name": "Pollen and fungal spores (ATR-FTIR)",
+      "short_name": "Pollen ATR-FTIR",
+      "domain": "Palynology / Aeroallergens",
+      "modality": "ATR-FTIR",
+      "task": "clf",
+      "repository": "Dryad (Zenodo mirror)",
+      "canonical_doi": "10.5061/dryad.f4v0s",
+      "license": "CC0-1.0",
+      "group_label": "Specimen replicate block",
+      "target_label": "Taxonomic order (3 classes)",
+      "raw_files": [
+        {
+          "local_name": "pollen_fresh_ftir.txt",
+          "url": "https://zenodo.org/api/records/4946433/files/ATRspectraFreshPollenSpores.txt/content"
+        },
+        {
+          "local_name": "pollen_wn.txt",
+          "url": "https://zenodo.org/api/records/4946433/files/Wavenumbers.txt/content"
+        },
+        {
+          "local_name": "pollen_meta.xlsx",
+          "url": "https://zenodo.org/api/records/4946433/files/ATR%20list%20of%20Fresh%20Pollen%20and%20Spores.xlsx/content"
+        }
+      ]
+    },
+    "zen_pulp_nir": {
+      "display_name": "Kraft wood pulp extractives (NIR)",
+      "short_name": "Wood Pulp NIR",
+      "domain": "Forest products / Biomaterials",
+      "modality": "NIR",
+      "task": "reg",
+      "repository": "Zenodo",
+      "canonical_doi": "10.5281/zenodo.21789850",
+      "license": "CC-BY-4.0",
+      "group_label": "Pulp specimen ID",
+      "target_label": "Total GC extractives (mg/kg)",
+      "raw_files": [
+        {
+          "local_name": "data_nir_21789850.xlsx",
+          "url": "https://zenodo.org/api/records/21789850/files/Data%20NIR.xlsx/content"
+        }
+      ]
+    },
+    "eco_pvy_greenhouse": {
+      "display_name": "Potato Virus Y greenhouse plants (VNIR-SWIR)",
+      "short_name": "Potato PVY",
+      "domain": "Plant pathology (Solanum tuberosum)",
+      "modality": "VNIR-SWIR",
+      "task": "clf",
+      "repository": "EcoSIS",
+      "canonical_doi": "ecosis:3c34826f-b264-473a-83aa-aa729bcd91db",
+      "source_url": "https://ecosis.org/package/potato-virus-y-detection-in-solanum-tuberosum--greenhouse-data",
+      "license": "Public Domain",
+      "group_label": "Potato plant ID",
+      "target_label": "PVY viral strain (4 classes)",
+      "raw_files": [
+        {
+          "local_name": "ecosis_pvy_greenhouse.csv.gz",
+          "url": "https://ecosis.org/api/package/3c34826f-b264-473a-83aa-aa729bcd91db/export?metadata=true",
+          "gzip_on_save": true
+        }
+      ]
+    },
+    "eco_lopex93": {
+      "display_name": "LOPEX93 multi-species leaves (VNIR-SWIR)",
+      "short_name": "LOPEX93 Leaves",
+      "domain": "Plant leaf optical traits",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "repository": "EcoSIS",
+      "canonical_doi": "ecosis:13aef0ce-dd6f-4b35-91d9-28932e506c41",
+      "source_url": "https://ecosis.org/package/leaf-optical-properties-experiment-database--lopex93-",
+      "license": "Open",
+      "group_label": "Plant leaf sample batch",
+      "target_label": "Chlorophyll a+b (ug/cm2)",
+      "raw_files": [
+        {
+          "local_name": "ecosis_lopex93.csv.gz",
+          "url": "https://ecosis.org/api/package/13aef0ce-dd6f-4b35-91d9-28932e506c41/export?metadata=true",
+          "gzip_on_save": true
+        }
+      ]
+    },
+    "zen_pine_ftir": {
+      "display_name": "Pine Diplodia inoculation (Handheld FT-IR)",
+      "short_name": "Pine FT-IR",
+      "domain": "Forest pathology (Pinus)",
+      "modality": "FT-IR",
+      "task": "clf",
+      "repository": "Zenodo",
+      "canonical_doi": "10.5281/zenodo.17708464",
+      "license": "CC-BY-4.0",
+      "group_label": "Individual pine tree",
+      "target_label": "Diplodia vs. Mock inoculation (2 classes)",
+      "raw_files": [
+        {
+          "local_name": "pine_ftir.csv",
+          "url": "https://zenodo.org/api/records/17708464/files/Pine_FTIR_avr_2der_TRIM.csv/content"
+        }
+      ]
+    },
+    "zen_raman_oils": {
+      "display_name": "Edible vegetable oils (Raman)",
+      "short_name": "Edible Oils Raman",
+      "domain": "Food authenticity (8 oils)",
+      "modality": "Raman",
+      "task": "clf",
+      "repository": "Zenodo",
+      "canonical_doi": "10.5281/zenodo.15279321",
+      "license": "CC-BY-4.0",
+      "group_label": "Oil x acquisition batch",
+      "target_label": "Edible oil class (8 classes)",
+      "raw_files": [
+        {
+          "local_name": "raman_oils.zip",
+          "url": "https://zenodo.org/api/records/15279321/files/Oil_data.zip/content"
+        }
+      ]
+    },
+    "zen_bacteria_nir": {
+      "display_name": "Food and clinical bacteria (NIR)",
+      "short_name": "Bacteria NIR",
+      "domain": "Food safety microbiology",
+      "modality": "NIR",
+      "task": "clf",
+      "repository": "Zenodo",
+      "canonical_doi": "10.5281/zenodo.10523185",
+      "license": "CC-BY-4.0",
+      "group_label": "Strain x biological replicate",
+      "target_label": "Gram-positive vs. Gram-negative (2 classes)",
+      "raw_files": [
+        {
+          "local_name": "multi_nir.csv",
+          "url": "https://zenodo.org/api/records/10523185/files/Whole%20NIR%20data_after%20normalization.csv/content"
+        },
+        {
+          "local_name": "multi_ref.xlsx",
+          "url": "https://zenodo.org/api/records/10523185/files/Reference_Data.xlsx/content"
+        }
+      ]
+    },
+    "eco_cucurbita": {
+      "display_name": "Field squash drought stress (VNIR-SWIR)",
+      "short_name": "Squash Stress",
+      "domain": "Crop stress physiology (Cucurbita pepo)",
+      "modality": "VNIR-SWIR",
+      "task": "clf",
+      "repository": "EcoSIS",
+      "canonical_doi": "10.21232/RLmYbmE3",
+      "license": "CC-BY-4.0",
+      "group_label": "Field plot",
+      "target_label": "Drought/sink treatment (3 classes)",
+      "raw_files": [
+        {
+          "local_name": "ecosis_cucurbita.csv.gz",
+          "url": "https://ecosis.org/api/package/563709f2-37c1-4b8d-b577-bf6c5cf63a94/export?metadata=true",
+          "gzip_on_save": true
+        }
+      ]
+    },
+    "eco_corn_varieties": {
+      "display_name": "Maize field varieties (VNIR-SWIR)",
+      "short_name": "Maize Varieties",
+      "domain": "Crop genetics (Zea mays)",
+      "modality": "VNIR-SWIR",
+      "task": "clf",
+      "repository": "EcoSIS",
+      "canonical_doi": "ecosis:c0e238ea-5b23-452c-bc40-f0cfe2c6f032",
+      "source_url": "https://ecosis.org/package/spectral-characterization-of-multiple-corn-varieties--west-madison-agricultural-station",
+      "license": "Open",
+      "group_label": "Variety x field replicate plot",
+      "target_label": "Maize variety (24 classes)",
+      "raw_files": [
+        {
+          "local_name": "ecosis_corn_varieties.csv.gz",
+          "url": "https://ecosis.org/api/package/c0e238ea-5b23-452c-bc40-f0cfe2c6f032/export?metadata=true",
+          "gzip_on_save": true
+        }
+      ]
+    },
+    "eco_purdue_plsr": {
+      "display_name": "Hardwood tree seedlings (VNIR-SWIR)",
+      "short_name": "Hardwood Seedlings",
+      "domain": "Forest pathology / physiology",
+      "modality": "VNIR-SWIR",
+      "task": "clf",
+      "repository": "EcoSIS",
+      "canonical_doi": "10.21232/bCRYo6R2",
+      "license": "Open",
+      "group_label": "Individual tree seedling",
+      "target_label": "Black walnut vs. Northern red oak (2 classes)",
+      "raw_files": [
+        {
+          "local_name": "ecosis_purdue_plsr.csv.gz",
+          "url": "https://ecosis.org/api/package/708d0278-a3c6-480b-8bb9-dc8eeb555855/export?metadata=true",
+          "gzip_on_save": true
+        }
+      ]
+    },
+    "eco_calcareous": {
+      "display_name": "UK calcareous grassland species (VNIR-SWIR)",
+      "short_name": "UK Grassland",
+      "domain": "Plant biodiversity (17 species)",
+      "modality": "VNIR-SWIR",
+      "task": "clf",
+      "repository": "EcoSIS",
+      "canonical_doi": "ecosis:c2d8ef33-6b47-4b8d-8ee1-d608901a9308",
+      "source_url": "https://ecosis.org/package/calcareous-grassland-species-over-growing-season-at-the-leaf-level",
+      "license": "Open",
+      "group_label": "Sampling date x species cluster",
+      "target_label": "Plant species (17 classes)",
+      "raw_files": [
+        {
+          "local_name": "ecosis_calcareous.csv.gz",
+          "url": "https://ecosis.org/api/package/c2d8ef33-6b47-4b8d-8ee1-d608901a9308/export?metadata=true",
+          "gzip_on_save": true
+        }
+      ]
+    },
+    "eco_knotweed": {
+      "display_name": "Invasive knotweed species (VNIR-SWIR)",
+      "short_name": "Knotweed Species",
+      "domain": "Invasive plant taxonomy (Reynoutria)",
+      "modality": "VNIR-SWIR",
+      "task": "clf",
+      "repository": "EcoSIS",
+      "canonical_doi": "ecosis:006a9bb7-ee4a-4335-b1bf-43dbe3cf6b32",
+      "source_url": "https://ecosis.org/package/leaf-level-invasive-knotweed-spectral-data-with-morphology",
+      "license": "ODC-Open",
+      "group_label": "Location x cane stem",
+      "target_label": "Knotweed species (4 classes)",
+      "raw_files": [
+        {
+          "local_name": "ecosis_knotweed.csv.gz",
+          "url": "https://ecosis.org/api/package/006a9bb7-ee4a-4335-b1bf-43dbe3cf6b32/export?metadata=true",
+          "gzip_on_save": true
+        }
+      ]
+    },
+    "zen_timber_nir": {
+      "display_name": "Beech timber lamellae (MicroNIR)",
+      "short_name": "Timber MicroNIR",
+      "domain": "Wood science / Forestry",
+      "modality": "MicroNIR",
+      "task": "reg",
+      "repository": "Zenodo",
+      "canonical_doi": "10.5281/zenodo.4736103",
+      "license": "CC-BY-4.0",
+      "group_label": "Wood lamella specimen",
+      "target_label": "Wood density (kg/m3)",
+      "raw_files": [
+        {
+          "local_name": "timber_nir.txt",
+          "url": "https://zenodo.org/api/records/4736103/files/raw%20microNIR%20spectra.txt/content"
+        },
+        {
+          "local_name": "timber_ref.txt",
+          "url": "https://zenodo.org/api/records/4736103/files/reference%20data.txt/content"
+        }
+      ]
+    },
+    "zen_pea_forage": {
+      "display_name": "Pea breeding forage quality (VNIR-SWIR leaf-clip)",
+      "short_name": "Pea Forage",
+      "domain": "Crop breeding (Pisum sativum)",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "repository": "Zenodo",
+      "canonical_doi": "10.5281/zenodo.7809305",
+      "license": "CC-BY-4.0",
+      "group_label": "Site-year x field plot (3 leaves/plot)",
+      "target_label": "Crude protein (% DM)",
+      "raw_files": [
+        {
+          "local_name": "pea_2019.xlsx",
+          "url": "https://zenodo.org/api/records/7809305/files/2019_GN_Hyperspectral%26GroundReferenceData.xlsx/content"
+        },
+        {
+          "local_name": "pea_2020.xlsx",
+          "url": "https://zenodo.org/api/records/7809305/files/2020_PM_Hyperspectral%26GroundReferenceData.xlsx/content"
+        }
+      ]
+    },
+    "eco_paddy_rice": {
+      "display_name": "Paddy rice nitrogen fertilization (VNIR-SWIR)",
+      "short_name": "Paddy Rice N",
+      "domain": "Cereal agronomy (Oryza sativa)",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "repository": "EcoSIS",
+      "canonical_doi": "ecosis:cc09d078-ff74-4a1a-a79f-3e1655abdbf8",
+      "source_url": "https://ecosis.org/package/paddy-rice-above-ground-biomass-at-different-growth-stages",
+      "license": "Open",
+      "group_label": "Location x site x replicate x N plot",
+      "target_label": "Total N fertilizer rate (kg/ha)",
+      "raw_files": [
+        {
+          "local_name": "ecosis_paddy_rice.csv.gz",
+          "url": "https://ecosis.org/api/package/cc09d078-ff74-4a1a-a79f-3e1655abdbf8/export?metadata=true",
+          "gzip_on_save": true
+        }
+      ]
+    },
+    "eco_angers": {
+      "display_name": "ANGERS leaf optical library (VNIR-SWIR)",
+      "short_name": "ANGERS Leaves",
+      "domain": "Plant leaf optical traits",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "repository": "EcoSIS",
+      "canonical_doi": "ecosis:2231d4f6-981e-4408-bf23-1b2b303f475e",
+      "source_url": "https://ecosis.org/package/angers-leaf-optical-properties-database--2003-",
+      "license": "Open",
+      "group_label": "Plant species",
+      "target_label": "Chlorophyll a+b (ug/cm2)",
+      "raw_files": [
+        {
+          "local_name": "ecosis_angers.csv.gz",
+          "url": "https://ecosis.org/api/package/2231d4f6-981e-4408-bf23-1b2b303f475e/export?metadata=true",
+          "gzip_on_save": true
+        }
+      ]
+    },
+    "eco_sierra_fresh": {
+      "display_name": "Sierra Nevada fresh leaves (VNIR-SWIR)",
+      "short_name": "Sierra Leaves",
+      "domain": "Forest foliar traits",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "repository": "EcoSIS",
+      "canonical_doi": "ecosis:0c23c6f5-6fdc-48a7-8977-40354c9f948d",
+      "source_url": "https://ecosis.org/package/fresh-leaf-spectra-and-measured-traits-from-the-sierra-nevada--ca--in-july-2023",
+      "license": "ODC-Open",
+      "group_label": "Botanical specimen ID",
+      "target_label": "Leaf mass per area (g/m2)",
+      "raw_files": [
+        {
+          "local_name": "ecosis_sierra_fresh.csv.gz",
+          "url": "https://ecosis.org/api/package/0c23c6f5-6fdc-48a7-8977-40354c9f948d/export?metadata=true",
+          "gzip_on_save": true
+        }
+      ]
+    },
+    "eco_rosa_rugosa": {
+      "display_name": "Coastal dune grassland leaves (VNIR-SWIR)",
+      "short_name": "Dune Grassland",
+      "domain": "Coastal plant traits",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "repository": "EcoSIS",
+      "canonical_doi": "10.21232/9nr6-sq54",
+      "license": "Open",
+      "group_label": "Field plot code",
+      "target_label": "Leaf nitrogen per area (mg/mm2)",
+      "raw_files": [
+        {
+          "local_name": "ecosis_rosa_rugosa.csv.gz",
+          "url": "https://ecosis.org/api/package/9db4c5a2-7eac-4e1e-8859-009233648e89/export?metadata=true",
+          "gzip_on_save": true
+        }
+      ]
+    },
+    "eco_talladega": {
+      "display_name": "Talladega forest trees (VNIR-SWIR)",
+      "short_name": "Talladega Trees",
+      "domain": "Forest canopy traits",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "repository": "EcoSIS",
+      "canonical_doi": "10.21232/kRB5Gjgi",
+      "license": "Public Domain",
+      "group_label": "Individual tree (species x DBH)",
+      "target_label": "Leaf mass per area (g/m2)",
+      "raw_files": [
+        {
+          "local_name": "ecosis_talladega.csv.gz",
+          "url": "https://ecosis.org/api/package/2408f75d-18a7-4915-8494-69afe50e0611/export?metadata=true",
+          "gzip_on_save": true
+        }
+      ]
+    },
+    "dryad_plant_div": {
+      "display_name": "Andean alpine flora (VNIR-SWIR)",
+      "short_name": "Andean Flora",
+      "domain": "Alpine plant traits",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "repository": "Dryad (Zenodo mirror)",
+      "canonical_doi": "10.5061/dryad.2ngf1vhtt",
+      "license": "CC0-1.0",
+      "group_label": "Elevation field site",
+      "target_label": "Site elevation (m)",
+      "raw_files": [
+        {
+          "local_name": "plant_div_spectra.csv",
+          "url": "https://zenodo.org/api/records/10477155/files/spectra.csv/content"
+        }
+      ]
+    }
+  }
+}

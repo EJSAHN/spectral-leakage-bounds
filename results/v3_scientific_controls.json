@@ -1,0 +1,25 @@
+{
+  "H5_top_k_eq_p_negative_control": {
+    "status": "PASS",
+    "delta_sup_selectk_pure": 0.0,
+    "delta_sup_selectk_fixlv": -2.220446049250313e-16
+  },
+  "H3_multiplicity_1_2_3_behavior": {
+    "status": "PASS",
+    "mult_1": {
+      "tsci_d2": 0.029133,
+      "frac_exact_dup": 0.0,
+      "frac_near_dup_05": 0.0
+    },
+    "mult_2": {
+      "tsci_d2": 1.0,
+      "frac_exact_dup": 1.0,
+      "frac_near_dup_05": 1.0
+    },
+    "mult_3": {
+      "tsci_d2": 0.0,
+      "frac_exact_dup": 1.0,
+      "frac_near_dup_05": 1.0
+    }
+  }
+}

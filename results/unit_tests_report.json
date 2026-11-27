@@ -1,0 +1,116 @@
+{
+  "UT1_theorem1_ghost_r2": {
+    "status": "PASS",
+    "max_abs_err": 0.045,
+    "max_group_r2": -0.0013,
+    "grid": [
+      {
+        "rho_true": 0.3,
+        "r_syn": 2,
+        "icc_est": 0.2993,
+        "r2_theoretical": 0.3918,
+        "r2_random_empirical": 0.3572,
+        "abs_err": 0.0346,
+        "r2_group_empirical": -0.0197
+      },
+      {
+        "rho_true": 0.3,
+        "r_syn": 5,
+        "icc_est": 0.3019,
+        "r2_theoretical": 0.7927,
+        "r2_random_empirical": 0.761,
+        "abs_err": 0.0317,
+        "r2_group_empirical": -0.041
+      },
+      {
+        "rho_true": 0.6,
+        "r_syn": 2,
+        "icc_est": 0.5972,
+        "r2_theoretical": 0.6531,
+        "r2_random_empirical": 0.6081,
+        "abs_err": 0.045,
+        "r2_group_empirical": -0.0302
+      },
+      {
+        "rho_true": 0.6,
+        "r_syn": 5,
+        "icc_est": 0.5995,
+        "r2_theoretical": 0.9557,
+        "r2_random_empirical": 0.9409,
+        "abs_err": 0.0147,
+        "r2_group_empirical": -0.0413
+      },
+      {
+        "rho_true": 0.85,
+        "r_syn": 2,
+        "icc_est": 0.8485,
+        "r2_theoretical": 0.771,
+        "r2_random_empirical": 0.7953,
+        "abs_err": 0.0243,
+        "r2_group_empirical": -0.027
+      },
+      {
+        "rho_true": 0.85,
+        "r_syn": 5,
+        "icc_est": 0.8492,
+        "r2_theoretical": 0.9923,
+        "r2_random_empirical": 0.9842,
+        "abs_err": 0.0081,
+        "r2_group_empirical": -0.0013
+      }
+    ]
+  },
+  "UT2_theorem2_tsci_audit": {
+    "status": "PASS",
+    "null_fpr_at_0p05": 0.0,
+    "n_null_trials": 40,
+    "monotonic_curve": [
+      {
+        "twin_frac": 0.0,
+        "mean_tsci_delta": -0.0082
+      },
+      {
+        "twin_frac": 0.25,
+        "mean_tsci_delta": 0.0141
+      },
+      {
+        "twin_frac": 0.5,
+        "mean_tsci_delta": 0.3206
+      },
+      {
+        "twin_frac": 1.0,
+        "mean_tsci_delta": 0.4991
+      }
+    ]
+  },
+  "UT3_fold_invariance_qr_and_budget": {
+    "status": "PASS",
+    "max_fold_invariance_diff": 0.0,
+    "qr_nested_pls_diff": 4.440892098500626e-16,
+    "qr_svd_ridge_diff": 6.38378239159465e-16,
+    "r_star_formula": 1.5,
+    "r_star_numerical": 1.5,
+    "mse_decomposition": {
+      "r1": {
+        "emp_var": 0.01648,
+        "theo_var": 0.01667,
+        "rel_err": 0.0114
+      },
+      "r2": {
+        "emp_var": 0.02971,
+        "theo_var": 0.03,
+        "rel_err": 0.0098
+      },
+      "r3": {
+        "emp_var": 0.04371,
+        "theo_var": 0.04333,
+        "rel_err": 0.0086
+      }
+    }
+  },
+  "UT4_exact_inference": {
+    "status": "PASS",
+    "k16_all_pos_p": 3.0517578125e-05,
+    "balanced_zero_p": 1.0
+  }
+}

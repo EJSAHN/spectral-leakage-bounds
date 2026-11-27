@@ -1,0 +1,74 @@
+{
+  "schema_version": "2.0",
+  "amendment_date": "2026-11-27",
+  "original_dataset_split_lock_sha256": "319f3d9d40747233a7cae742f0e0b4529bab4ce58d22e0e2f2d391af53a12adb",
+  "original_preanalysis_protocol_sha256": "d8163cf6d05880eabaebbacb78a2368c0f4c50a32c69d1577f96d84de3eddd09",
+  "note": "Original frozen protocol files remain preserved byte-for-byte; this amendment records post-freeze parser corrections and expanded diagnostic analyses on the identical 16-dataset held-out split.",
+  "data_corrections": [
+    {
+      "slug": "eco_sierra_fresh",
+      "raw_file": "ecosis_sierra_fresh.csv.gz",
+      "raw_uncompressed_sha256": "cd60ba536da656326fb3af5bba3e594e9274f837f395be2d2a11af66db10a7ac",
+      "old_harmonized_sha256": "1a773932ed2997d0d4ae5eabd3af0d6e3106aa4726b02828f55161ab364e42c8",
+      "new_harmonized_sha256": "8c935262e9de75219c35c707493d38fd4790c0749782331342a1c193d1c174c8",
+      "reason": "EcoSIS export places one first-scan specimen reflectance block in columns 350..2500 and all 363 individual leaf-clip reflectance replicates in columns 350.1..2500.1 (verified by exact 6-decimal equality of the first replicate per sample_id between both blocks and part_of_plant='Leaf' across all 363 rows). Parser switched from un-suffixed to .1 block.",
+      "affected_analyses": [
+        "H1a",
+        "H1b",
+        "H2",
+        "H3",
+        "H4",
+        "H5"
+      ]
+    },
+    {
+      "slug": "zen_pea_forage",
+      "old_modality_label": "VNIR-NIR HSI",
+      "new_modality_label": "VNIR-SWIR",
+      "harmonized_sha256_unchanged": "15eca40dbb004e8dc9dedea18a32c7bae2f5b5b5c4cd00d83f690da601137232",
+      "reason": "Corrected instrument modality label to match SVC HR-1024i leaf-clip point spectroradiometer (3 leaves per plot; Sangjan et al. 2023). Numeric spectral arrays unchanged.",
+      "affected_analyses": [
+        "Modality metadata and figure/table labels only"
+      ]
+    }
+  ],
+  "locked_vs_postfreeze_registry": {
+    "locked_confirmatory": [
+      "H1a: Random vs. Group-blocked 5-fold CV (PLS primary; Ridge, RBF-SVM, RF sensitivity)",
+      "H1b: Group-shuffled zero-signal Ghost excess (Random vs. Group-blocked CV across 4 learners)",
+      "H2: Proposition 1 unlabeled Eq. (3) Spearman correlation with empirical Ghost excess",
+      "H3_full: Full-matrix vs. 1-scan control TSCI evaluation (matched-space audit added post-freeze)",
+      "H4_k0: Fixed scan count (kappa = 0) Ridge r = 1 vs. r = 3 (averaged & pooled)",
+      "H5_base: Global unsup. PCA, global outer-CV PLS LV tuning, and combined SelectKBest+LV"
+    ],
+    "postfreeze_exploratory_diagnostics": [
+      "Proposition 1 single-factor baseline comparisons (ICC alone, mean_r alone, q_bar alone; real-target delta correlations)",
+      "Grouping-unit subgroup splits (Specimen/batch K=8 vs. Plot/species/site K=8; High-homogeneity K=14) and Pine FT-IR tissue stratification",
+      "H3 unmatched row-count N confounding baseline, nominal control FPR audit, 10-repeat size-matched (M vs. M) r=2 and r=3 LODO benchmarks, and controlled pair-duplication stress test",
+      "H4 positive cost-ratio exploration (kappa in {5, 10, 20}), PLS budget frontier, common-baseline pooled vs. averaged r=3 direct contrast, and ICC-vs-gain correlation",
+      "H5 scaling-isolated pure SelectKBest(25) (nested LV and fixed LV=6) plus top_k=p negative control"
+    ]
+  },
+  "expected_harmonized_sha256": {
+    "dryad_plant_div": "558a94b9873b7b0c040d38a6c7c9a3e6daefe14d75192ab5f5f96d9e8bbdcf8e",
+    "dryad_pollen_ftir": "6dcbdf1e366c7d06cfcdd70f390261bae59e0b2d5b985e7b4f6eabc0b182b477",
+    "eco_angers": "0f9f7f6b37947564204e194f04a90f8f99b95278e70abd75f9ebb556f03524cb",
+    "eco_calcareous": "48442650908ead8b55b8d82f49f8171f105dc7d6b47b6ca27e19c694e039ece4",
+    "eco_corn_varieties": "1e7b540d6856e06e4d2133677a3615aa2c72415b17b795620bbc111693d09958",
+    "eco_cucurbita": "ee0ca30f9758e06241a0ca4aae7298427ecb5bd09204b157c419e89f50d1bdab",
+    "eco_knotweed": "2081317464a0a61530b700067fee2fd09a38a84210016822cbb92f708cd63eb2",
+    "eco_lopex93": "59bdbc8804690b3c8265ad59e28fc44208522ac413897fcf7cd64f552ecfb408",
+    "eco_paddy_rice": "bae74e08198d31b853b2205574be9230f02ae735ff8fab34db7239e5da88da71",
+    "eco_purdue_plsr": "68b4f611e6f587a360a9ff50d81b2a72793cd91c965deb4abe1a46ece69827d2",
+    "eco_pvy_greenhouse": "dbed052b6fc2ba4ce5e53248ce8a3aa6dc26c3d0dab5eb5e577538105708703e",
+    "eco_rosa_rugosa": "317d0f2da645c05e5507f3e14ae92afd7aa0b7899485ff81f244a1eda98a65f3",
+    "eco_sierra_fresh": "8c935262e9de75219c35c707493d38fd4790c0749782331342a1c193d1c174c8",
+    "eco_talladega": "dad51de14c81f4e5155bd789a504edecd6508d551711812170f6f4efb2ec8d83",
+    "zen_bacteria_nir": "475751f988f71977226f6cf4cc3973e0a1900dc1d607fa849933035dece5d158",
+    "zen_pea_forage": "15eca40dbb004e8dc9dedea18a32c7bae2f5b5b5c4cd00d83f690da601137232",
+    "zen_pine_ftir": "cbfe8eea7fc82d46cc5baca3ff6ee06148b8c897f16eb337f271e8103a31a358",
+    "zen_pulp_nir": "c259552758d38a57582d354f87ad36f0e9c1b06e0bde57cab05f72fec0481081",
+    "zen_raman_oils": "ca2a56c7aff23a8d790adb7b47027247326d3cbe3b857ada2ce65f3932cf17f1",
+    "zen_timber_nir": "c706daa9a4eee07a189c1f0aeb5d31c4ef563607cdaaa3db362a4ea5d45cd135"
+  }
+}

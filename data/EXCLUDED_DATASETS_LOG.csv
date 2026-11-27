@@ -1,0 +1,27 @@
+candidate_slug,doi_or_id,repository,exclusion_reason
+zen_ash_ftir,10.5281/zenodo.17708464,Zenodo,Duplicate parent study (shares Zenodo record 17708464 with zen_pine_ftir)
+zen_tomato_nir,10.5281/zenodo.10633732,Zenodo,"Pre-averaged 1 spectrum per sample (no within-specimen replicate groups, r=1.00)"
+zen_chicken_nir,10.5281/zenodo.22772884,Zenodo,Pre-averaged spectra without biological replicate IDs (r=1.01)
+zen_oliveoil_nir,10.5281/zenodo.15576646,Zenodo,"Small pre-averaged mixture matrix (N=48, r=1.00 per mixture)"
+zen_honey_ftir,10.5281/zenodo.15648108,Zenodo,Insufficient sample count (N=28 spectra total)
+dryad_avocado_felix,10.5061/dryad.98sf7m0rj,Dryad,Pre-averaged spectra per fruit ID (Variety x Sample ID r=1.00; Harvest Date confounded with Variety)
+dryad_avocado_oo,10.5061/dryad.98sf7m0rj,Dryad,"Pre-averaged spectra (Sample ID r=1.00, 1 scan per fruit)"
+dryad_metabolite_nir,10.5061/dryad.324ch00,Dryad,Proprietary binary .spc spectral files (non-tabular)
+dryad_walnut_nir,10.5061/dryad.xksn02vfp,Dryad,Dryad v2 file endpoint returned HTTP 401 without Zenodo mirror
+dryad_litter_ground,10.5061/dryad.hdr7sqvrk,Dryad,Dryad v2 file endpoint returned HTTP 401 without Zenodo mirror
+figshare_wheat_bread,10.1021/acsfoodscitech.6c00754.s001,Figshare,"Archive contains Word prediction logs (.docx), not raw spectral matrix"
+zen_wheat_don_nir,10.5281/zenodo.20931697,Zenodo,Individual Excel files exceed 15 MB per-file disk cap (15.26-15.84 MB)
+zen_mangrove_hsi,10.5281/zenodo.22827229,Zenodo,Long-format plot averages with only 15 plots and mixed illumination/sensor classes
+zen_tewes_raman,10.5281/zenodo.17018212,Zenodo,Pre-averaged mean Raman curves only (no replicate scans)
+eco_oak_wilt,10.21232/h90m-mg68,EcoSIS,Exceeds 15 MB per-file cap (20.58 MB compressed)
+eco_drydowns,10.21232/egGyynzX,EcoSIS,Exceeds 15 MB per-file cap (16.09 MB compressed)
+eco_sorghum_n,ecosis:eb492231-a217-4aaa-9857-dae642a85ed3,EcoSIS,Omitted for workspace <=100 MB budget (13.37 MB compressed)
+eco_maize_n,10.21232/y5TTxY3N,EcoSIS,Omitted for workspace <=100 MB budget (11.87 MB compressed)
+eco_soybean_aphid,ecosis:cdbb6b09-b481-4022-a0da-ad95a8b085d8,EcoSIS,Omitted for workspace <=100 MB budget (11.18 MB compressed)
+eco_sierra_dried,ecosis:9708be68-e6d6-4f1e-8145-b4710f4d3142,EcoSIS,Duplicate Sierra Nevada 2023 campaign (eco_sierra_fresh retained; 10.03 MB)
+eco_pepper_kn,10.21232/C2RP4W,EcoSIS,Replicates per plant are four incompatible optical modes (reflectance/transmittance/absorbance/dry)
+eco_pvy_hawaii,ecosis:6f1f8aa6-93c0-4fb1-ab1a-b0eaab0b2252,EcoSIS,Same UW EnSpec PVY program (eco_pvy_greenhouse retained) and low row_id infection purity (0.637)
+eco_wheat_hessian,10.21232/qpx6-2145,EcoSIS,Exported CSV lacks metadata/target columns (0 metadata columns)
+eco_eight_crops,10.21232/C2GM2Z,EcoSIS,Only 1 spectrum per leaf specimen (r=1.00) and only 8 crop species
+eco_ngee_panama,ecosis:22dc6b53-5d4a-45c6-9d02-000d0f0ec5a0,EcoSIS,Single barcode per leaf (BNL_Barcode r=1.00) and large compressed size (7.47 MB)
+eco_cedar_creek_2014,ecosis:acbe2150-2fa7-467c-bd56-889ba7284d00,EcoSIS,Omitted for workspace <=100 MB budget (8.00 MB) and mixed diversity-plot purity (0.859)

@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "freeze_policy": "Local SHA-256 dataset split lock created strictly before held-out evaluation (not externally registered on OSF).",
+  "random_seed": 20261126,
+  "n_pilot": 4,
+  "n_heldout": 16,
+  "pilot_datasets": [
+    {
+      "slug": "dryad_pollen_ftir",
+      "modality": "ATR-FTIR",
+      "task": "clf",
+      "canonical_doi": "10.5061/dryad.f4v0s",
+      "harmonized_n": 417,
+      "n_groups": 175,
+      "harmonized_sha256": "6dcbdf1e366c7d06cfcdd70f390261bae59e0b2d5b985e7b4f6eabc0b182b477"
+    },
+    {
+      "slug": "zen_pulp_nir",
+      "modality": "NIR",
+      "task": "reg",
+      "canonical_doi": "10.5281/zenodo.21789850",
+      "harmonized_n": 431,
+      "n_groups": 54,
+      "harmonized_sha256": "c259552758d38a57582d354f87ad36f0e9c1b06e0bde57cab05f72fec0481081"
+    },
+    {
+      "slug": "eco_pvy_greenhouse",
+      "modality": "VNIR-SWIR",
+      "task": "clf",
+      "canonical_doi": "ecosis:3c34826f-b264-473a-83aa-aa729bcd91db",
+      "harmonized_n": 474,
+      "n_groups": 80,
+      "harmonized_sha256": "dbed052b6fc2ba4ce5e53248ce8a3aa6dc26c3d0dab5eb5e577538105708703e"
+    },
+    {
+      "slug": "eco_lopex93",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "canonical_doi": "ecosis:13aef0ce-dd6f-4b35-91d9-28932e506c41",
+      "harmonized_n": 320,
+      "n_groups": 64,
+      "harmonized_sha256": "59bdbc8804690b3c8265ad59e28fc44208522ac413897fcf7cd64f552ecfb408"
+    }
+  ],
+  "heldout_datasets": [
+    {
+      "slug": "zen_pine_ftir",
+      "modality": "FT-IR",
+      "task": "clf",
+      "canonical_doi": "10.5281/zenodo.17708464",
+      "harmonized_n": 500,
+      "n_groups": 100,
+      "harmonized_sha256": "cbfe8eea7fc82d46cc5baca3ff6ee06148b8c897f16eb337f271e8103a31a358"
+    },
+    {
+      "slug": "zen_raman_oils",
+      "modality": "Raman",
+      "task": "clf",
+      "canonical_doi": "10.5281/zenodo.15279321",
+      "harmonized_n": 560,
+      "n_groups": 56,
+      "harmonized_sha256": "ca2a56c7aff23a8d790adb7b47027247326d3cbe3b857ada2ce65f3932cf17f1"
+    },
+    {
+      "slug": "zen_bacteria_nir",
+      "modality": "NIR",
+      "task": "clf",
+      "canonical_doi": "10.5281/zenodo.10523185",
+      "harmonized_n": 2707,
+      "n_groups": 42,
+      "harmonized_sha256": "475751f988f71977226f6cf4cc3973e0a1900dc1d607fa849933035dece5d158"
+    },
+    {
+      "slug": "eco_cucurbita",
+      "modality": "VNIR-SWIR",
+      "task": "clf",
+      "canonical_doi": "10.21232/RLmYbmE3",
+      "harmonized_n": 517,
+      "n_groups": 18,
+      "harmonized_sha256": "ee0ca30f9758e06241a0ca4aae7298427ecb5bd09204b157c419e89f50d1bdab"
+    },
+    {
+      "slug": "eco_corn_varieties",
+      "modality": "VNIR-SWIR",
+      "task": "clf",
+      "canonical_doi": "ecosis:c0e238ea-5b23-452c-bc40-f0cfe2c6f032",
+      "harmonized_n": 288,
+      "n_groups": 144,
+      "harmonized_sha256": "1e7b540d6856e06e4d2133677a3615aa2c72415b17b795620bbc111693d09958"
+    },
+    {
+      "slug": "eco_purdue_plsr",
+      "modality": "VNIR-SWIR",
+      "task": "clf",
+      "canonical_doi": "10.21232/bCRYo6R2",
+      "harmonized_n": 987,
+      "n_groups": 235,
+      "harmonized_sha256": "68b4f611e6f587a360a9ff50d81b2a72793cd91c965deb4abe1a46ece69827d2"
+    },
+    {
+      "slug": "eco_calcareous",
+      "modality": "VNIR-SWIR",
+      "task": "clf",
+      "canonical_doi": "ecosis:c2d8ef33-6b47-4b8d-8ee1-d608901a9308",
+      "harmonized_n": 1100,
+      "n_groups": 221,
+      "harmonized_sha256": "48442650908ead8b55b8d82f49f8171f105dc7d6b47b6ca27e19c694e039ece4"
+    },
+    {
+      "slug": "eco_knotweed",
+      "modality": "VNIR-SWIR",
+      "task": "clf",
+      "canonical_doi": "ecosis:006a9bb7-ee4a-4335-b1bf-43dbe3cf6b32",
+      "harmonized_n": 483,
+      "n_groups": 81,
+      "harmonized_sha256": "2081317464a0a61530b700067fee2fd09a38a84210016822cbb92f708cd63eb2"
+    },
+    {
+      "slug": "zen_timber_nir",
+      "modality": "MicroNIR",
+      "task": "reg",
+      "canonical_doi": "10.5281/zenodo.4736103",
+      "harmonized_n": 1035,
+      "n_groups": 108,
+      "harmonized_sha256": "c706daa9a4eee07a189c1f0aeb5d31c4ef563607cdaaa3db362a4ea5d45cd135"
+    },
+    {
+      "slug": "zen_pea_forage",
+      "modality": "VNIR-NIR HSI",
+      "task": "reg",
+      "canonical_doi": "10.5281/zenodo.7809305",
+      "harmonized_n": 216,
+      "n_groups": 72,
+      "harmonized_sha256": "15eca40dbb004e8dc9dedea18a32c7bae2f5b5b5c4cd00d83f690da601137232"
+    },
+    {
+      "slug": "eco_paddy_rice",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "canonical_doi": "ecosis:cc09d078-ff74-4a1a-a79f-3e1655abdbf8",
+      "harmonized_n": 567,
+      "n_groups": 96,
+      "harmonized_sha256": "bae74e08198d31b853b2205574be9230f02ae735ff8fab34db7239e5da88da71"
+    },
+    {
+      "slug": "eco_angers",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "canonical_doi": "ecosis:2231d4f6-981e-4408-bf23-1b2b303f475e",
+      "harmonized_n": 276,
+      "n_groups": 43,
+      "harmonized_sha256": "0f9f7f6b37947564204e194f04a90f8f99b95278e70abd75f9ebb556f03524cb"
+    },
+    {
+      "slug": "eco_sierra_fresh",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "canonical_doi": "ecosis:0c23c6f5-6fdc-48a7-8977-40354c9f948d",
+      "harmonized_n": 363,
+      "n_groups": 35,
+      "harmonized_sha256": "1a773932ed2997d0d4ae5eabd3af0d6e3106aa4726b02828f55161ab364e42c8"
+    },
+    {
+      "slug": "eco_rosa_rugosa",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "canonical_doi": "10.21232/9nr6-sq54",
+      "harmonized_n": 256,
+      "n_groups": 50,
+      "harmonized_sha256": "317d0f2da645c05e5507f3e14ae92afd7aa0b7899485ff81f244a1eda98a65f3"
+    },
+    {
+      "slug": "eco_talladega",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "canonical_doi": "10.21232/kRB5Gjgi",
+      "harmonized_n": 156,
+      "n_groups": 59,
+      "harmonized_sha256": "dad51de14c81f4e5155bd789a504edecd6508d551711812170f6f4efb2ec8d83"
+    },
+    {
+      "slug": "dryad_plant_div",
+      "modality": "VNIR-SWIR",
+      "task": "reg",
+      "canonical_doi": "10.5061/dryad.2ngf1vhtt",
+      "harmonized_n": 858,
+      "n_groups": 40,
+      "harmonized_sha256": "558a94b9873b7b0c040d38a6c7c9a3e6daefe14d75192ab5f5f96d9e8bbdcf8e"
+    }
+  ]
+}

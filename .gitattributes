@@ -1,0 +1,4 @@
+protocol/*.json text eol=lf
+protocol/*.sha256 text eol=lf
+data/raw/expected_sha256.json text eol=lf
+data/processed/expected_harmonized_sha256.json text eol=lf

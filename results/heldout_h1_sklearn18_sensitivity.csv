@@ -1,0 +1,17 @@
+slug,short_name,modality,task,random_score_172,group_score_172,delta_real_172,random_score_180,group_score_180,delta_real_180,delta_shift_180_minus_172
+zen_pine_ftir,Pine FT-IR,FT-IR,clf,0.6188,0.5792,0.0396,0.6188,0.5788,0.04,0.0004
+zen_raman_oils,Edible Oils Raman,Raman,clf,0.835,0.527143,0.307857,0.835,0.666071,0.168929,-0.138928
+zen_bacteria_nir,Bacteria NIR,NIR,clf,0.999458,0.979112,0.020346,0.999458,0.976003,0.023455,0.003109
+eco_cucurbita,Squash Stress,VNIR-SWIR,clf,0.568991,0.463536,0.105455,0.568991,0.509247,0.059744,-0.045711
+eco_corn_varieties,Maize Varieties,VNIR-SWIR,clf,0.504167,0.355556,0.148611,0.504167,0.434722,0.069444,-0.079167
+eco_purdue_plsr,Hardwood Seedlings,VNIR-SWIR,clf,0.997735,0.997059,0.000676,0.997735,0.999205,-0.001471,-0.002147
+eco_calcareous,UK Grassland,VNIR-SWIR,clf,0.832401,0.725953,0.106447,0.832401,0.774524,0.057877,-0.04857
+eco_knotweed,Knotweed Species,VNIR-SWIR,clf,0.952785,0.928512,0.024273,0.952785,0.92874,0.024045,-0.000228
+zen_timber_nir,Timber MicroNIR,MicroNIR,reg,0.399245,0.086107,0.313138,0.399245,0.086107,0.313138,0.0
+zen_pea_forage,Pea Forage,VNIR-SWIR,reg,0.204043,0.12999,0.074053,0.204043,0.12999,0.074053,0.0
+eco_paddy_rice,Paddy Rice N,VNIR-SWIR,reg,0.425509,0.35769,0.067819,0.425509,0.35769,0.067819,0.0
+eco_angers,ANGERS Leaves,VNIR-SWIR,reg,0.937826,0.887195,0.050632,0.937826,0.887195,0.050632,0.0
+eco_sierra_fresh,Sierra Leaves,VNIR-SWIR,reg,0.912637,0.839345,0.073292,0.912637,0.839345,0.073292,0.0
+eco_rosa_rugosa,Dune Grassland,VNIR-SWIR,reg,0.843366,0.835519,0.007848,0.843366,0.835519,0.007848,0.0
+eco_talladega,Talladega Trees,VNIR-SWIR,reg,0.934457,0.909372,0.025085,0.934457,0.909372,0.025085,0.0
+dryad_plant_div,Andean Flora,VNIR-SWIR,reg,0.372771,0.106675,0.266096,0.372771,0.106675,0.266096,0.0
